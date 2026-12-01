@@ -22,35 +22,79 @@
 #     print("else")
 
 
-a=10
-b=10
+# a=10
+# b=10
 
-print(id(a))
-print(id(b))
-
-
-a=7843297483298387247328
-b=7686
-c=7478387
-
-print(a+b)
-print(a+c)
+# print(id(a))
+# print(id(b))
 
 
-a=10
-z=10
-b=2.6
-c=True
-d=5+6j
-s="hello"
-y=''
+# a=7843297483298387247328
+# b=7686
+# c=7478387
+
+# print(a+b)
+# print(a+c)
 
 
-print(id(a))
-print(id(b))
-print(id(z))
-print(type(b))
-print(type(a))
-print(type(c))
-print(type(d))
-print(type(s))        
+# a=10
+# z=10
+# b=2.6
+# c=True
+# d=5+6j
+# s="hello"
+# y=''
+
+
+# print(id(a))
+# print(id(b))
+# print(id(z))
+# print(type(b))
+# print(type(a))
+# print(type(c))
+# print(type(d))
+# print(type(s))        
+
+
+# number1=int(input("Enter the fisrt value"))
+# number2=int(input("Enter the second value"))
+# c=number1+number2
+# print(c)
+# print(type(c))
+# print(id(c))
+
+
+
+
+
+
+
+
+
+
+
+
+
+# number1=int(input("enter the first number"))
+# number2=int(input("enter the second number"))
+# # multiply of nuumber 1 and number2
+# c=number1*number2
+# print("multiply of number1 and number2")
+# print(c)
+
+
+
+
+
+number1=int(input("enter the first number"))
+
+number2=int(input("enter the second number"))
+c=number1/number2
+print("division of number1 and number2",c)
+
+
+
+
+
+
+
