@@ -1,12 +1,14 @@
 # a=10
 # b=20
-# # this is use for addd two number single
+# # this is use for addd two number single operator
 # print(a+b)
 
-
+# multiple comments
 # # this is for you
 # # this is my page
 
+
+# triple comments and triple quates string
 # a="""
 # my name is pushpendra kumar
 # i am study web development 
@@ -64,17 +66,6 @@
 # print(id(c))
 
 
-
-
-
-
-
-
-
-
-
-
-
 # number1=int(input("enter the first number"))
 # number2=int(input("enter the second number"))
 # # multiply of nuumber 1 and number2
@@ -84,13 +75,11 @@
 
 
 
+# number1=int(input("enter the first number"))
 
-
-number1=int(input("enter the first number"))
-
-number2=int(input("enter the second number"))
-c=number1/number2
-print("division of number1 and number2",c)
+# number2=int(input("enter the second number"))
+# c=number1/number2
+# print("division of number1 and number2",c)
 
 
 
