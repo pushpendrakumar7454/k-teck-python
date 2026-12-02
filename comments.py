@@ -87,3 +87,105 @@
 
 
 
+
+
+
+
+
+
+
+
+# add to cart
+
+# 
+# 
+# 
+
+# a="""
+
+# """
+a=10
+b=10
+
+# age=20
+# int=20 number
+
+# complx 5+6j
+
+# print(id(a))
+# print(id(b))
+
+# print("my name  is pushpendra kumar")
+# print('i have study web development')
+# print("""
+#     i have hjdcjs
+#     dgssjf
+#     gsdjfjdsh
+#     dhsjhj
+# """)
+
+# age=20
+# if(age<=20):
+#     print(True)
+# else:
+#     print(False)  
+
+# a=4+7j
+# print(type(a))      
+    
+
+# number1=str(input("Enter the fisrt number-: "))
+# number2=int(input("Enter the second number-: "))
+
+# print(number1)
+# print(type(number1))
+# print(number2)
+# print(type(number2))
+
+
+# result=number1+number2
+# print("Add two number program",result)
+
+
+
+
+
+
+
+# num1=int(input("enter num1"))
+# num2=int(input("enter"))
+# print(num1+num2)
+
+
+
+
+
+
+
+
+
+
+
+
+# number1=int(input("enter the first number"))
+# number2=int(input("enter the second number"))
+# result=(number1+number2)
+# print(result)
+
+
+# number1=complex(input("enter the first number"))
+# number2=complex(input("enter the second number"))
+
+# result=number1*number2
+# print(result)
+
+# number1=int(input("enter the first number"))
+# number2=int(input("enter the second number"))
+# result=number1-number2
+# print(result)
+
+# number1=int(input("enter the first number"))
+# number2=int(input("enter the second number"))
+
+# result=number1/number2
+# print(result)
