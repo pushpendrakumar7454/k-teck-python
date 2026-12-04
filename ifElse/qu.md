@@ -5,7 +5,7 @@
 3. Find the largest among three numbers without using max().
 4. Write a program to check whether the light is ON or OFF.
 5. Write a program to check whether a number is greater than 50 or not.
-6.Write a program to check whether a number is divisible by 5.
+6. Write a program to check whether a number is divisible by 5.
 7. Check whether a number is divisible by both 5 and 11.
 8. Create a simple calculator using operators.
 9. Check whether a year is a leap year.

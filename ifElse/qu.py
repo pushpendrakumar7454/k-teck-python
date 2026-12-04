@@ -8,16 +8,20 @@
 #     print("Zero")    
 
 
-# a=20
-# b=40
-# c=80
+a=20
+b=20
+c=80
 
-# if(a>b and a>c):
-#     print(a,"is bigger")
-# elif (b>a and b>c):
-#     print(b,"is bigger")
-# else:
-#     print(c,"is bigger")        
+if(a>b and a>c):
+    print(a,"is bigger")
+elif (b>a and b>c):
+    print(b,"is bigger")
+elif(a==b):
+    print(a,"and",b,"same")
+elif(a==c):
+    print(a,"and",c,"is same")
+    
+
 
 
 
