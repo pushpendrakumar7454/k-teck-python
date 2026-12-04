@@ -189,3 +189,50 @@ b=10
 
 # result=number1/number2
 # print(result)
+
+
+
+
+
+
+
+
+# number1=int(input("enter the first number"))
+# number2=int(input("enter the second number"))
+# result=number1 + number2
+# print(result)
+
+# number1=int(input("enter the first number"))
+# number2=int(input("enter the second number"))
+# result= number1//number2
+# print(result)
+
+# number1=int(input("enter the first number"))
+# number2=int(input("enter the second number"))
+# result= number1%number2
+# print(result)
+
+# number1=int(input("enter the first number"))
+# print(number1**2)
+
+# logical comparision
+# a=(5+10)*15
+# print(a)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

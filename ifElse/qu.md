@@ -1,0 +1,55 @@
+1. Operators & Conditions (1–10)
+1. Check whether a number is positive, negative, or zero.
+2. Find the largest among three numbers without using max().
+3. Check whether a number is divisible by both 5 and 11.
+4. Create a simple calculator using operators.
+5. Check whether a year is a leap year.
+6. Find the greatest of four numbers using nested if.
+7. Check whether a character is a vowel or consonant.
+8. Check whether a number is a three-digit number.
+9. Find the electricity bill based on unit consumption.
+10. Create a grading system using marks and conditions.
+2. Loops & Number Logic (11–20)
+11. Print all prime numbers between 1 and 100.
+12. Check whether a number is prime.
+13. Find the factorial of a number without using a function.
+14. Print the Fibonacci series up to N terms.
+15. Reverse a number without converting it into a string.
+16. Check whether a number is a palindrome.
+17. Check whether a number is an Armstrong number.
+18. Find the sum of all even and odd numbers separately from 1 to N.
+19. Find the GCD (HCF) of two numbers.
+20. Find the LCM of two numbers.
+3. String Programs (21–30)
+21. Reverse a string without using slicing.
+22. Count vowels, consonants, digits, and spaces in a string.
+23. Check whether a string is a palindrome.
+24. Find the frequency of each character in a string.
+25. Remove duplicate characters from a string.
+26. Find the first non-repeating character.
+27. Find the longest word in a sentence.
+28. Check whether two strings are anagrams.
+29. Count the frequency of each word in a sentence.
+30. Find the second most frequent character in a string.
+4. List & Tuple Programs (31–40)
+31. Find the second-largest element without using sort() or max().
+32. Remove duplicate elements from a list.
+33. Find common elements between two lists.
+34. Separate even and odd numbers into different lists.
+35. Find the missing number from a sequence.
+36. Rotate a list to the right by K positions.
+37. Find pairs whose sum equals a given target.
+38. Find the intersection and union of two lists.
+39. Flatten a nested list.
+40. Find the maximum difference between two elements in a list.
+5. Advanced Python Programs (41–50)
+41. Create a function to check prime numbers.
+42. Create a recursive function to calculate factorial.
+43. Create a lambda function to find the square of a number.
+44. Use map() to calculate the square of every element in a list.
+45. Use filter() to find all even numbers from a list.
+46. Create a dictionary to store student names and marks.
+47. Sort a dictionary according to its values.
+48. Create a class for a bank account with deposit and withdrawal methods.
+49. Create a program to read and write data into a file.
+50. Create a program to handle division by zero using exception handling.
