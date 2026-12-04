@@ -58,7 +58,7 @@
 #     print("Number is Wrong")
 
 
-year=int(input("ENter a year-: "))
+# year=int(input("ENter a year-: "))
 
 
 
@@ -75,3 +75,38 @@ year=int(input("ENter a year-: "))
 #     print("leep year")
 # else:
 #     print("not")    
+
+
+# char=str(input("Enter a char-: "))
+
+# vowel='aeiou'
+
+# if(not char.isalpha()):
+#     print("please enter valid char....")
+
+# else:
+#     for i in vowel:
+#       if(char==i):
+#         print("vowel")
+#         break
+#     else:
+#         print("consonents")    
+
+# if(not char.isalpha()):
+#     print("invalid char")
+
+
+
+# elif(chr=="a" or char=="e" or chr=="i" or chr=="o" or char=="u"):
+#     print("Vowel")
+# else:
+#     print("consonents")   
+#  
+
+
+# num=int(input("Enter the number-: "))
+
+# if(num>=100 and num<=999):
+#     print("three digit number")
+# else:
+#     print("Not a three digit number")    
