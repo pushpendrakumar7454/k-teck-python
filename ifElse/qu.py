@@ -110,3 +110,21 @@
 #     print("three digit number")
 # else:
 #     print("Not a three digit number")    
+
+
+# num = int(input("Enter a number: "))
+
+# if  (num <= -100 and num >= -999):
+#     print("Three digit number")
+# else:
+#     print("Not a three digit number")
+
+
+# password=input("Enter password-: ")
+
+# if(len(password)>=8):
+#     print("Valid password")
+# else:
+#     print("invalid password")    
+
+# (year%4==0 and year%100!=0) or(year%400==0)
