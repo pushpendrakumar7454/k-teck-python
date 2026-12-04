@@ -1,14 +1,20 @@
 1. Operators & Conditions (1–10)
 1. Check whether a number is positive, negative, or zero.
 2. Find the largest among three numbers without using max().
+Write a program to check whether the light is ON or OFF.
+Write a program to check whether a number is greater than 50 or not.
+Write a program to check whether a number is divisible by 5.
 3. Check whether a number is divisible by both 5 and 11.
 4. Create a simple calculator using operators.
 5. Check whether a year is a leap year.
-6. Find the greatest of four numbers using nested if.
+6. write a program number is even and odd
 7. Check whether a character is a vowel or consonant.
-8. Check whether a number is a three-digit number.
-9. Find the electricity bill based on unit consumption.
-10. Create a grading system using marks and conditions.
+8. Check whether a number is a three-digit number.///////
+Write a program to check whether a person is an adult or minor.
+9  Write a program to check whether a person is eligible for voting.
+10 .Write a program to check whether a student is pass or fail.
+11. Create a grading system using marks and conditions.////////
+Write a program to check whether a password has at least 8 characters.
 2. Loops & Number Logic (11–20)
 11. Print all prime numbers between 1 and 100.
 12. Check whether a number is prime.
