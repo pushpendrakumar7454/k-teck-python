@@ -203,3 +203,41 @@
 
 # else:
 #     print("Student is Fail")
+
+
+
+
+
+
+
+
+
+
+
+mark=int(input("Enter a mark-: "))
+
+if(mark>100 or mark<0):
+    print("inavlid marks")
+
+elif(mark>=90):
+    print("gread A+")
+    print("excellent marks")
+
+elif(mark>=80):
+    print("grade A")
+    print("good marks")
+elif(mark>=70):
+    print("B grade")
+    print("good performance")
+elif(mark>=60):
+    print("Grade c")
+    print("average performance")
+elif(mark>=45):
+    print("grade d")
+    print("Need imporement")
+elif(mark>=33):
+    print("grade E")
+    print("just pass")            
+else:
+    print("fail") 
+    print("please keep learning and  hard work")   

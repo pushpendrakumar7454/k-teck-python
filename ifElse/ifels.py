@@ -13,15 +13,15 @@
 #     print("all number same ")   
 
 
-num=int(input("ENter a number-:"))
+# num=int(input("ENter a number-:"))
 
-if(num>=0):
-    if(num==0):
-        print("zero")
-    else:
-        print("positive")
-else:
-    print("Negative")            
+# if(num>=0):
+#     if(num==0):
+#         print("zero")
+#     else:
+#         print("positive")
+# else:
+#     print("Negative")            
 
 
 
