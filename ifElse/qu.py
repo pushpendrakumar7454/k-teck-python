@@ -542,3 +542,25 @@
 
 # else:
 #     print("Student is not eligible due to low marks")
+
+
+
+# year=2021
+
+# if(year%4==0):
+#     if(year%100==0):
+#         if(year%400==0):
+#             print("leep year")
+#         else:
+#             print("not a leep year")
+#     else:
+#         print("leep year")
+# else:
+#     print("not a leep year")         
+# 
+year=2024
+
+if(year%400==0 and year==100!=0) or (year%4==0):
+    print("leep year")
+else:
+    print("not a leep year")    
