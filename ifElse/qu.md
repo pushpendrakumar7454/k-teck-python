@@ -20,6 +20,14 @@
 
 
 
+2.Check whether a number is positive, negative or zero using nested if-else.
+3.Check whether a person is eligible for a job (age 18 or above, qualification graduate).
+4.Check whether a student passed or failed. If passed, check whether marks are above 80.
+5.Check whether a number is even or odd. If even, check whether it is divisible by 4.
+
+
+
+
 
 
 
