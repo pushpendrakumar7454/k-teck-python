@@ -1,0 +1,105 @@
+# number1=int(input("enter number first"))
+# number2=int(input("enter number second"))
+# number3=int(input("enter number third"))
+
+# if(number1>number2 and number1>number3):
+#     print(number1,"is grater")
+# elif(number2>number1 and number2> number3):
+
+#   print(number2,"is graeter")
+# elif(number3>number2 and number3>number1):
+#    print(number3,"is greater")
+# else:
+#     print("all number same ")   
+
+
+num=int(input("ENter a number-:"))
+
+if(num>=0):
+    if(num==0):
+        print("zero")
+    else:
+        print("positive")
+else:
+    print("Negative")            
+
+
+
+# number1=int(input("enter the first number"))
+# if(number1%2==0):
+#    print("even")
+# else:
+#    print("odd")
+
+
+# number1=int(input("enter the first number"))
+# if(number1>0):
+#     print("positive")
+# elif(number1<0):
+
+#     print("negative")
+# else:
+#     print("zero")    
+
+
+# str=(input("enter a caracter"))
+
+# if(str=="on"):
+#     print("light is on")
+# else:
+#     print("light is off")
+
+# number1=int(input("enter the first number"))
+# if(number1>50):
+#     print("numberis greater than 50")
+# else:
+#     print("number is less than 50")    
+# number1=int(input("enter the number"))
+
+# if(number1%5==0):
+#     print("number is divisible")
+# else:
+#     print("number is not divisible")    
+# number1=int(input("enter the number"))
+# if(number1%5==0 and number1%11==0):
+#     print("number is divisible")
+# else:
+#     print("number is not divisible")    
+
+# str=(input("enter a character"))
+# if(str=="a" or str=="e" or str=="i" or str=="o" or str=="u"):
+#     print("character is vowel")
+# else:
+#     print("character is ")
+
+# # "NAMAN"
+# number1=int(input("enter the number"))
+# if(number1>99 and number1<999):
+#     print("number is a three-digit number")
+# else:
+#     print("number is not a three-digit number")    
+# number1=int(input("enter the age"))
+# if(number1>18 and number1<60):
+#     print("is a adult")
+# elif(number1<18):
+#     print("is a minor")    
+# else:
+#     print("is an old")
+# number1=int(input("enter the age"))
+# if(number1<=18):
+#     print("person is eligible foe vote")
+# else:
+#     print("person is not eligible for vote")    
+
+
+# year=int(input("Entter a year-: "))
+
+
+# if(year%400==0):
+#     print("leep year")
+# elif(year%100==0):
+#     print("not a leep year")
+# elif(year%4==0):
+#     print("leep year")
+# else:
+#     print("not a leep year")            

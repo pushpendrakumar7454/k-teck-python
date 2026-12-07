@@ -8,18 +8,30 @@
 #     print("Zero")    
 
 
-a=20
-b=20
-c=80
+# a=20
+# b=20
+# c=80
 
-if(a>b and a>c):
-    print(a,"is bigger")
-elif (b>a and b>c):
-    print(b,"is bigger")
-elif(a==b):
-    print(a,"and",b,"same")
-elif(a==c):
-    print(a,"and",c,"is same")
+# if(a>b and a>c):
+#     print(a,"is bigger")
+# elif (b>a and b>c):
+#     print(b,"is bigger")
+# elif(a==b):
+#     print(a,"and",b,"same")
+# elif(a==c):
+#     print(a,"and",c,"is same")
+
+
+
+# age = int(input("Enter your age: "))
+
+# if age >= 18:
+#     if age >= 60:
+#         print("Senior Citizen and Eligible")
+#     else:
+#         print("Eligible for Voting")
+# else:
+#     print("Not Eligible for Voting")
     
 
 
@@ -132,3 +144,44 @@ elif(a==c):
 #     print("invalid password")    
 
 # (year%4==0 and year%100!=0) or(year%400==0)
+
+
+# a=90
+# b=60
+# c=60
+
+# if(a>b):
+#     if(a>c):
+#         print("a is greater")
+#     else:
+#         print("c is greater")
+# else:
+#     if(b>c):
+#         print("b is greater")
+#     else:print("c is greater")
+
+
+a = 60
+b = 60
+c = 40
+
+if a == b and b == c:
+    print("All numbers are equal")
+
+elif a == b and a > c:
+    print("a and b are equal and greatest")
+
+elif b == c and b > a:
+    print("b and c are equal and greatest")
+
+elif a == c and a > b:
+    print("a and c are equal and greatest")
+
+elif a > b and a > c:
+    print("a is greatest")
+
+elif b > a and b > c:
+    print("b is greatest")
+
+else:
+    print("c is greatest")
