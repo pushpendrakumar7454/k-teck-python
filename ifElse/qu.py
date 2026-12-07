@@ -214,30 +214,42 @@
 
 
 
-mark=int(input("Enter a mark-: "))
+# mark=int(input("Enter a mark-: "))
 
-if(mark>100 or mark<0):
-    print("inavlid marks")
+# if(mark>100 or mark<0):
+#     print("inavlid marks")
 
-elif(mark>=90):
-    print("gread A+")
-    print("excellent marks")
+# elif(mark>=90):
+#     print("gread A+")
+#     print("excellent marks")
 
-elif(mark>=80):
-    print("grade A")
-    print("good marks")
-elif(mark>=70):
-    print("B grade")
-    print("good performance")
-elif(mark>=60):
-    print("Grade c")
-    print("average performance")
-elif(mark>=45):
-    print("grade d")
-    print("Need imporement")
-elif(mark>=33):
-    print("grade E")
-    print("just pass")            
-else:
-    print("fail") 
-    print("please keep learning and  hard work")   
+# elif(mark>=80):
+#     print("grade A")
+#     print("good marks")
+# elif(mark>=70):
+#     print("B grade")
+#     print("good performance")
+# elif(mark>=60):
+#     print("Grade c")
+#     print("average performance")
+# elif(mark>=45):
+#     print("grade d")
+#     print("Need imporement")
+# elif(mark>=33):
+#     print("grade E")
+#     print("just pass")            
+# else:
+#     print("fail") 
+#     print("please keep learning and  hard work")   
+
+
+
+# age=50
+
+# if(age>=18):
+#     print("age is elegible")
+#     license=input("doo you have licence(YES/NO)-: ")
+#     if(license=="YES"):
+#         print("elegible fo driving")
+# else:
+#     print("Not Eligible for Driving License")        
