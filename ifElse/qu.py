@@ -558,9 +558,9 @@
 # else:
 #     print("not a leep year")         
 # 
-year=2024
+# year=2024
 
-if(year%400==0 and year==100!=0) or (year%4==0):
-    print("leep year")
-else:
-    print("not a leep year")    
+# if(year%400==0 and year==100!=0) or (year%4==0):
+#     print("leep year")
+# else:
+#     print("not a leep year")    
