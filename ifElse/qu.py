@@ -253,3 +253,120 @@
 #         print("elegible fo driving")
 # else:
 #     print("Not Eligible for Driving License")        
+
+
+
+# num=50
+
+# if(num%5==0):
+#     print("number devided by 5")
+#     if(num%10==0):
+#         print(("num also devide by 10"))
+#     else:
+#         print("num is not devided by 10")    
+# else:
+#     print("nummber is not devided by five")
+
+
+
+# age = int(input("Enter your age: "))
+
+# if age >= 18:
+#     print("Age is eligible")
+
+#     ticket = input("Do you have a ticket? (yes/no): ")
+
+#     if ticket == "yes":
+#         print("You can enter the movie")
+#     else:
+#         print("You cannot enter without a ticket")
+
+# else:
+#     print("You are not eligible to watch this movie")
+
+
+# mark=int(input("Enter your marks-: "))
+
+# if(mark>75):
+#     print("marks is elegible for schholship")
+#     income=int(input("Enter a income-: "))
+#     if(income<120000):
+#         print("elegible for schholship ")
+#     else:
+#         print(("income is high so not elegible for schoolship"))
+# else:
+#     print("mark is low")            
+
+
+# year=2022
+
+
+# if(year%4==0):
+#     if(year%100==0):
+#         if(year%400==0):
+#             print("leep year")
+#         else:
+#             print('not ')
+#     else:
+#         print("leep")
+# else:
+#     print("not")                    
+
+
+
+
+# num = int(input("Enter a number: "))
+
+# if num > 100:
+#     print("Number is greater than 100")
+
+#     if num % 2 == 0:
+#         print("Number is divisible by 2")
+#     else:
+#         print("Number is not divisible by 2")
+
+# else:
+#     print("Number is not greater than 100")
+
+
+# age=26
+
+
+# if(age>=22):
+#     print("person age is 21 above")
+#     income=int(input("Enter a income--: "))
+
+#     if(income>=1200):
+#         print("person is elegible for loan")
+#     else:
+#         print("person is not elegible for loan")
+# else:
+#     print("person age is leass 21")     
+# 
+
+
+# password=input("Enter a password-:")
+
+# if(len(password)>=8):
+#     print("password is low")
+#     confim=input("please confirm your password-: ")
+
+#     if(password==confim):
+#         print("valid password")
+#     else:
+#         print("invalid pasword")
+# else:
+#     print("Password must be at least 8 characters")     
+# 
+# 
+# 
+# marks = 75
+# entrance_marks = 65
+
+# if marks > 60:
+#     if entrance_marks > 50:
+#         print("Eligible for college admission")
+#     else:
+#         print("Not eligible: Entrance marks are low")
+# else:
+#     print("Not eligible: Marks are low")       
