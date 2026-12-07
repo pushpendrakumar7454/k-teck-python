@@ -161,27 +161,45 @@
 #     else:print("c is greater")
 
 
-a = 60
-b = 60
-c = 40
+# a = 60
+# b = 60
+# c = 40
 
-if a == b and b == c:
-    print("All numbers are equal")
+# if a == b and b == c:
+#     print("All numbers are equal")
 
-elif a == b and a > c:
-    print("a and b are equal and greatest")
+# elif a == b and a > c:
+#     print("a and b are equal and greatest")
 
-elif b == c and b > a:
-    print("b and c are equal and greatest")
+# elif b == c and b > a:
+#     print("b and c are equal and greatest")
 
-elif a == c and a > b:
-    print("a and c are equal and greatest")
+# elif a == c and a > b:
+#     print("a and c are equal and greatest")
 
-elif a > b and a > c:
-    print("a is greatest")
+# elif a > b and a > c:
+#     print("a is greatest")
 
-elif b > a and b > c:
-    print("b is greatest")
+# elif b > a and b > c:
+#     print("b is greatest")
 
-else:
-    print("c is greatest")
+# else:
+#     print("c is greatest")
+
+
+
+# Nested If-Else means writing an if-else statement inside another if or else statement.
+
+
+# marks = int(input("Enter your marks: "))
+
+# if marks >= 33:
+#     print("Student is Pass")
+
+#     if marks > 80:
+#         print("Excellent Performance")
+#     else:
+#         print("Good Performance")
+
+# else:
+#     print("Student is Fail")
