@@ -103,3 +103,76 @@
 #     print("leep year")
 # else:
 #     print("not a leep year")            
+
+
+# num1=int(input("enter the first number"))
+# num2=int(input("enter the second number"))
+# opr=input("enter the opr(+,-,*,/)")
+# if(opr=="+"):
+#     result=num1+num2
+# elif(opr=="-"):
+#     result=num1-num2
+# elif(opr=="*"):
+#     result=num1*num2
+# elif(opr=="/"):
+#     result=num1/num2
+# else:
+#     print("invalid opr")
+
+# print(result)                    
+
+
+# num1=int(input("enter marks"))
+
+# if(num1>100 or num1<0 ):
+#     result='invalid marks'
+
+# elif(num1>=90):
+#     result="a"
+# elif(num1>=70):
+#     result="b"
+# elif(num1>=50):
+#     reult="c"    
+# elif(num1>=33):
+#     result="d"
+# else:
+#     print("fail")
+# print(result)    
+
+# num1=int(input("enter the age"))
+
+# if(num1>=18):
+#     print("user is greater than 18")
+#     num2=input("enter the education")
+#     if(num2=="graduate"):
+#         print("graduate so available for job")
+#     else:("user is not eligible")
+
+# else:
+#    print("user is less thsn 18")    
+
+# num1=int(input("enter marks"))
+# if(num1>=33):
+#     print("pass")
+#     num2=int(input("enter marks"))
+#     if(num2>80):           
+#      print("got above 80 marks")
+#     else:
+#        print("not get above 80 marks")
+# else:
+#    print("fail")
+
+num1=int(input("enetr number"))
+if(num1%2==0):
+ print("even")
+ if(num1%4==0):
+  print("disible of 4")
+ else:
+  print("not divisible by 4")
+
+else:
+ print("odd")  
+
+
+
+ 
