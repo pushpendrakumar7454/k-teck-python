@@ -370,3 +370,175 @@
 #         print("Not eligible: Entrance marks are low")
 # else:
 #     print("Not eligible: Marks are low")       
+
+
+
+# num=0
+# if(num>=0):
+#     if(num==0):
+#         print("zero")
+#     else:
+#         print("positive")
+# else:
+#     print("negative")            
+
+
+# age=19
+
+
+# if(age>=18):
+#     print("user age is above 18")
+#     qualification=input("Enter your qualification-:")
+
+#     if(qualification in ("BCA","BSC","BA")):
+#         print("user is availble for a job")
+#     else:
+#         print("user is not availble for a job")
+# else:
+#     print("user is less age 18")        
+
+
+# mark=32
+
+# if(mark>=33):
+#     print("student is pass")
+
+#     if(mark>80):
+#         print("and student got it 80 above marks")
+#     else:
+#         print("and student pass but student not get is 80 marks")    
+
+
+# else:
+#     print("student is fail")    
+
+
+# num=20
+
+# if(num%2==0):
+#     print("Even")
+
+#     if(num%4==0):
+#         print("and divided by 4")
+# else:
+#     print("false")    
+
+
+# age=19
+
+# if(age>=18):
+#     print("person is above 18")
+#     license=input("do you have licence(YES/NO)-: ")
+#     if(license=="YES"):
+#         print("person is availble for lerning licence")
+#     else:
+#         print("first get a lerning licence")    
+# else:
+#     print("person is not availble for lerning licence")    
+
+
+# num = int(input("Enter a number: "))
+
+# if num % 5 == 0:
+#     print("Number is divisible by 5")
+
+#     if num % 10 == 0:
+#         print("Number is also divisible by 10")
+#     else:
+#         print("Number is not divisible by 10")
+
+# else:
+#     print("Number is not divisible by 5")
+
+
+# age = int(input("Enter your age: "))
+
+# if age >= 18:
+#     print("Person is above 18")
+
+#     ticket = input("Do you have a ticket? (yes/no): ")
+
+#     if ticket == "yes":
+#         print("Person can enter the movie")
+#     else:
+#         print("Person cannot enter without a ticket")
+
+# else:
+#     print("Person is not eligible due to age")
+
+# marks = int(input("Enter your marks: "))
+
+# if marks > 75:
+#     print("Student marks are above 75")
+
+#     income = int(input("Enter your family income: "))
+
+#     if income < 200000:
+#         print("Student is eligible for scholarship")
+#     else:
+#         print("Student is not eligible due to high income")
+
+# else:
+#     print("Student is not eligible due to low marks")
+
+
+# num = int(input("Enter a number: "))
+
+# if num > 100:
+#     print("Number is greater than 100")
+
+#     if num % 2 == 0:
+#         print("Number is divisible by 2")
+#     else:
+#         print("Number is not divisible by 2")
+
+# else:
+#     print("Number is not greater than 100")
+
+
+# age = int(input("Enter your age: "))
+
+# if age >= 21:
+#     print("Person age is eligible")
+
+#     salary = int(input("Enter your salary: "))
+
+#     if salary > 25000:
+#         print("Person is eligible for bank loan")
+#     else:
+#         print("Person is not eligible due to low salary")
+
+# else:
+#     print("Person is not eligible due to age")
+
+
+# password = input("Enter your password: ")
+
+# if len(password) >= 8:
+#     print("Password length is valid")
+
+#     confirm_password = input("Confirm your password: ")
+
+#     if password == confirm_password:
+#         print("Password is valid")
+#     else:
+#         print("Password does not match")
+
+# else:
+#     print("Password must contain at least 8 characters")
+
+
+# marks = int(input("Enter your marks: "))
+
+# if marks > 60:
+#     print("Student marks are above 60")
+
+#     entrance_marks = int(input("Enter your entrance exam marks: "))
+
+#     if entrance_marks > 50:
+#         print("Student is eligible for college admission")
+#     else:
+#         print("Student is not eligible due to low entrance marks")
+
+# else:
+#     print("Student is not eligible due to low marks")

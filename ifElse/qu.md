@@ -27,6 +27,7 @@
 
 
 1. Check whether a person is eligible for a driving license. If age is 18 or above, check whether the person has a learning license.
+
 2. Check whether a number is divisible by 5. If divisible, check whether it is also divisible by 10.
 
 3. Check whether a person can enter a movie. If age is 18 or above, check whether the person has a ticket.
