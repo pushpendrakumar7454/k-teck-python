@@ -26,6 +26,22 @@
 5.Check whether a number is even or odd. If even, check whether it is divisible by 4.
 
 
+1. Check whether a person is eligible for a driving license. If age is 18 or above, check whether the person has a learning license.
+2. Check whether a number is divisible by 5. If divisible, check whether it is also divisible by 10.
+3. Check whether a person can enter a movie. If age is 18 or above, check whether the person has a ticket.
+4. Check whether a student is eligible for a scholarship. If marks are above 75, check whether family income is below ₹2 lakh.
+
+Medium Level
+
+5. Check whether a year is a leap year. If divisible by 4, check whether it is divisible by 100. If divisible by 100, check whether it is divisible by 400.
+6. Check whether a number is greater than 100. If yes, check whether it is divisible by 2.
+7. Check whether a person is eligible for a bank loan. If age is 21 or above, check whether salary is above ₹25,000.
+8. Check whether a password is valid. If password length is at least 8, check whether it matches the confirm password.
+
+Challenge Level
+
+9. Check whether a triangle can be formed. If the sum of any two sides is greater than the third side, check all three conditions.
+10. Check whether a person is eligible for a college admission. If marks are above 60, check whether entrance exam marks are above 50.
 
 
 
