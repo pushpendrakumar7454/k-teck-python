@@ -606,3 +606,27 @@
 #     print("computer win")
 # else:
 #     print("invalid input")            
+
+# numbers = [10, 20, 30, 40, 50]
+
+# total = sum(numbers)
+# count = len(numbers)
+
+# print(total)
+# print(count)
+
+# mean = total / count
+
+# print("Mean:", mean)
+
+
+# numbers = [10, 50, 20, 5]
+
+# print(max(numbers))
+# print(min(numbers))
+
+# import datetime
+
+# today = datetime.datetime.now()
+
+# print(today)

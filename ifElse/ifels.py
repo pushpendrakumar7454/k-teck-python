@@ -162,16 +162,16 @@
 # else:
 #    print("fail")
 
-# num1=int(input("enetr number"))
-# if(num1%2==0):
-#  print("even")
-#  if(num1%4==0):
-#   print("disible of 4")
-#  else:
-#   print("not divisible by 4")
+num1=int(input("enetr number"))
+if(num1%2==0):
+ print("even")
+ if(num1%4==0):
+  print("disible of 4")
+ else:
+  print("not divisible by 4")
 
-# else:
-#  print("odd")  
+else:
+ print("odd")  
 
 
 
