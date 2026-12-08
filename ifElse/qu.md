@@ -15,7 +15,7 @@
 13. Write a program to check whether a person is eligible for voting.
 14 .Write a program to check whether a student is pass or fail.
 15. Create a grading system using marks and conditions.////////
-16.Write a program to check whether a password has at least 8 characters.
+16. Write a program to check whether a password has at least 8 characters.
 
 
 
