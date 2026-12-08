@@ -564,3 +564,45 @@
 #     print("leep year")
 # else:
 #     print("not a leep year")    
+
+
+
+# import random
+
+# computer=random.choice(["rock","paper","scissor"])
+# user=input("Enter your choice-: ")
+
+# print("computer choice",computer)
+
+# if(user==computer):
+#     print("draw")
+# elif(user=="rock" and computer=="scissor"):
+#     print("You win")
+# elif(user=="paper" and computer=="rock"):
+#     print("you win")
+# elif(user=="scissor" and computer=="paper"):
+#     print("you win")
+# elif(user=="rock" or user=="paper" or user=="scissor"):
+#     print("computer win")
+# else:
+#     print("invalid input")            
+
+
+
+
+
+# import random 
+
+# computer=random.randint(1,6)
+
+# user=int(input("Enter your choice (1,6)-: "))
+# print("computer choose-:",computer)
+
+# if(user==computer):
+#     print("you win")
+# elif(user>computer):
+#     print("computer win")
+# elif(user<computer):
+#     print("computer win")
+# else:
+#     print("invalid input")            
