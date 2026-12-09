@@ -79,3 +79,37 @@ a=[1,2,3,4,5,6]
 # print(b.count(2))
 
 # print(len(b))
+
+
+
+
+
+
+
+
+
+
+
+
+a=[1,2,3,4,5,6,7]
+# print(a.index(4))//index deta h
+# print(a[5])//value deta h
+
+# print(a[0:6:2]) last ka include nhi hoga
+
+# a.pop(2)
+# print(a)
+# a.reverse()
+# print(a)
+# a.sort(reverse=True)
+# print(a)
+# print(a.count(6))
+# a.clear()
+# print(a)
+
+# a.append(6)
+# print(a)
+# a.insert(1,49)
+# print(a)
+# a.extend([3,4,5,6])
+# print(a)
