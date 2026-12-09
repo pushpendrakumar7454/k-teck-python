@@ -633,5 +633,5 @@
 
 
 
-# index,slice,sort,reverse,pop,clear,insert,extend,extand,len,count
+# index,slice,sort,reverse,pop,clear,insert,extend,extand,len,count,del a[1]
 # index,slice,count,len
