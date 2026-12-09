@@ -27,6 +27,55 @@
 # print(marks)
 
 
+a=[1,2,3,4,5,6]
+# print(a[0])
+# print(a[-1])
+
+# print(a[1:4:2])
+# Index Table:
+# Index	Value	क्या होगा?
+# 0	1	Skip
+# 1	2	Select
+# 2	3	Skip
+# 3	4	Select
+# 4	5	Stop (शामिल नहीं होगा)
+# 5	6	Skip
+# a.append(8)
+# print(a)
+
+# a.pop()
+# print(a)
+
+# a.reverse()
+# print(a)
+
+# a.sort()
+# print(a)
+
+# a.sort(reverse=True)
+# print(a)
+
+# a.clear()
+# print(a)
+
+# a.insert(1,10)
+# print(a)
+# a.extend([4,5,6])
+# print(a)
 
 
+# print(len(a))
+# a.pop()
+# print(a)
 
+# a.remove(4)
+# print(a)
+
+# b=(1,2,3,4,5,6,9)
+# print(a[5])
+# print(a.index(5))
+# print(a[1:4])
+
+# print(b.count(2))
+
+# print(len(b))

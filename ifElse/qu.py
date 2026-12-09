@@ -630,3 +630,8 @@
 # today = datetime.datetime.now()
 
 # print(today)
+
+
+
+# index,slice,sort,reverse,pop,clear,insert,extend,extand,len,count
+# index,slice,count,len
