@@ -82,5 +82,10 @@ student["mobile"]=12738494
 # print(student)
 
 # student = {"name": "Pushpendra", "age": 22}
-# student.setdefault("name", "Rahul")
+# student.setdefault("mobile",64834738)
 # print(student)
+
+# a={"name":"rahul","age":22}
+# b=dict.fromkeys(a,"rahul")
+# print(a)
+# print(b)
