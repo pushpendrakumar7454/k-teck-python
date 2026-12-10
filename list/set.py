@@ -39,19 +39,19 @@
 # set=set()
 # print(type(set))
 
-student={
-    "name":'natural',
-    "age":22,
-    "course":"bca"
-}
+# student={
+#     "name":'natural',
+#     "age":22,
+#     "course":"bca"
+# }
 
 
 
-student.update({"name":"pushpendra"})
-student.update({"city":"aligarh"})
-student.update({"math":80,"english":100})
-student["name"]="rahul"
-student["mobile"]=12738494
+# student.update({"name":"pushpendra"})
+# student.update({"city":"aligarh"})
+# student.update({"math":80,"english":100})
+# student["name"]="rahul"
+# student["mobile"]=12738494
 # print(student["name"])
 # del student["name"]
 # student.clear()
@@ -89,3 +89,4 @@ student["mobile"]=12738494
 # b=dict.fromkeys(a,"rahul")
 # print(a)
 # print(b)
+
