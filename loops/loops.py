@@ -101,3 +101,24 @@
 #     rev = i + rev
 
 # print("Reverse number:", rev)
+
+
+
+
+
+
+
+
+
+
+
+
+
+# list=[]
+
+
+
+# numbers = input("Enter numbers: ").split()
+
+# print(numbers)
+
