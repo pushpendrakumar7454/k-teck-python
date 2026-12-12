@@ -39,3 +39,22 @@
 #         print(i)
 #     i=i+1    
 
+# 1. Print numbers from 1 to 10.
+# 2. Print numbers from 1 to 20.
+# 3. Print numbers from 10 to 1.
+# 4. Print "Hello Python" 5 times.
+# 5. Print even numbers from 1 to 50.
+# 6. Print odd numbers from 1 to 50.
+# 7. Print numbers from 1 to 100.
+# 8. Print multiples of 5 from 1 to 100.
+# 9. Print numbers from 50 to 1.
+# 10. Print your name 10 times.
+
+
+num=int(input("Enter a number-:"))
+count=0
+
+for i in str(num):
+    count=count+1
+
+print(count)    
