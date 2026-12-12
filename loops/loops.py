@@ -60,9 +60,36 @@
 # print(count)    
 
 
-# num=int(input("Enter the number-: "))
+# num = int(input("Enter the number: "))
 
-# sum=0
+# total = 0
+
+# for i in range(1, num + 1):
+#     total = total + i
+
+# print("Sum =", total)   
+
+
+# fact=1
+
+# for i in range(1,11):
+#     fact=fact*i
+# print(fact)    
+
+
+# num=int(input("Enter a number-: "))
+
+# fact=1
+
+# for i in range(1,num+1):
+#     fact=fact*i
+# print(fact)    
+
+
+# num = int(input("Enter a number: "))
+# rev = ""
+
 # for i in str(num):
-#     sum=sum+int(i)
-# print(sum)    
+#     rev = i + rev
+
+# print("Reverse number:", rev)
