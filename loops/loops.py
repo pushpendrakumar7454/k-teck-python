@@ -70,6 +70,14 @@
 # print("Sum =", total)   
 
 
+# num = int(input("Enter a number: "))
+# total = 0
+
+# for i in str(num):
+#     total = total + int(i)
+
+# print("Sum of digits:", total)
+
 # fact=1
 
 # for i in range(1,11):
