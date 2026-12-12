@@ -51,10 +51,18 @@
 # 10. Print your name 10 times.
 
 
-num=int(input("Enter a number-:"))
-count=0
+# num=int(input("Enter a number-:"))
+# count=0
 
-for i in str(num):
-    count=count+1
+# for i in str(num):
+#     count=count+1
 
-print(count)    
+# print(count)    
+
+
+# num=int(input("Enter the number-: "))
+
+# sum=0
+# for i in str(num):
+#     sum=sum+int(i)
+# print(sum)    
