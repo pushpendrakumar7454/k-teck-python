@@ -26,9 +26,16 @@
 #     i=i+1
 # print(sum)        
 
-i=1
+# i=1
 
-while(i<=10):
-    print(i*i)
-    i=i+1
+# while(i<=10):
+#     print(i*i)
+#     i=i+1
 
+# num=int(input("Enter a digit-:"))
+# count=0
+
+# while(num>0):
+#     num=num//10
+#     count=count+1
+# print(count)    
