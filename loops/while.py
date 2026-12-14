@@ -54,12 +54,23 @@
 #         continue
 #     print(i)
 
-i=0
-count=0
+# i=0
+# count=0
 
-while(i<=100):
-    if(i%5==0):
-        print(i)
-        count=count+1
-    i=i+1    
-print(count)    
+# while(i<=100):
+#     if(i%5==0):
+#         print(i)
+#         count=count+1
+#     i=i+1    
+# print(count)    
+
+
+# i = 0
+
+# while i <= 10:
+#     if i == 6 or i == 8:
+#         i = i + 1
+#         continue
+
+#     print(i)
+#     i = i + 1
