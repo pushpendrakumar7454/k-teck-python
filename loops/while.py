@@ -53,3 +53,13 @@
 #     if(i==6):
 #         continue
 #     print(i)
+
+i=0
+count=0
+
+while(i%100==0):
+    if(i%5==0):
+        print(i)
+        count=count+1
+    i=i+1    
+print(count)    
