@@ -57,7 +57,7 @@
 i=0
 count=0
 
-while(i%100==0):
+while(i<=100):
     if(i%5==0):
         print(i)
         count=count+1
