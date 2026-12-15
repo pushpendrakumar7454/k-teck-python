@@ -77,11 +77,11 @@
 
 
 
-num=int(input("Enter your num-: "))
+# num=int(input("Enter your num-: "))
 
-last=num%10
+# last=num%10
 
-while(num>=10):
-    num=num//10
-print("Last",last)
-print("First",num)    
+# while(num>=10):
+#     num=num//10
+# print("Last",last)
+# print("First",num)    
