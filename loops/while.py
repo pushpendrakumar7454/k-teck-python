@@ -74,3 +74,14 @@
 
 #     print(i)
 #     i = i + 1
+
+
+
+num=int(input("Enter your num-: "))
+
+last=num%10
+
+while(num>=10):
+    num=num//10
+print("Last",last)
+print("First",num)    
