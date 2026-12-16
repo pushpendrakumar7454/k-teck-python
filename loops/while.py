@@ -85,3 +85,33 @@
 #     num=num//10
 # print("Last",last)
 # print("First",num)    
+
+
+# num=int(input("Enter a nuum-: "))
+
+# isPrime=True
+
+# if(num<2):
+#     print("Not prime")
+# for i in range(2,num):
+#     if(num%i==0):
+#         isPrime=False
+#         break
+# if(isPrime):
+#     print("Is Prime")
+# else:
+#     print("Not prime")        
+
+
+
+
+# for num in range(2,101):
+#     isPrime=True
+
+#     for i in range(2,num):
+#         if(num%i==0):
+#             isPrime=False
+#             break
+
+#     if(isPrime):
+#         print(num)
