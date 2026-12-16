@@ -115,3 +115,156 @@
 
 #     if(isPrime):
 #         print(num)
+
+
+# num=int(input("Enter your num-:  "))
+
+# largest=0
+
+# while(num>0):
+#     digit=num%10
+
+#     if(digit>largest):
+#         largest=digit
+#     num=num//10
+# print(largest)        
+    
+# num=int(input("Enter a number-:"))
+
+# even=0
+# odd=0
+
+# while(num>0):
+#     digit=num%10
+#     if(digit%2==0):
+#         even=even+1
+#     else:
+#         odd=odd+1
+#     num=num//10
+
+# print("Even num :",even)
+# print("Odd num :",odd)
+
+
+# digit ke factorial ka sum
+# num=int(input("Enter a number-: "))
+
+# temp=num
+# strong=0
+
+# while(num>0):
+#     digit=num%10
+
+#     fact=1
+#     for i in range(1,digit+1):
+#         fact=fact*i
+#     strong=strong+fact
+#     num=num//10
+
+# if(temp==strong):
+#     print("strong number")
+# else:
+#     print("not")    
+
+
+# digit ki power ka sum
+
+
+
+
+# num=int(input("Enter a number-: "))
+# temp=num
+# org=num
+# arm=0
+
+# count=0
+# while (num>0):
+#     num=num//10
+#     count=count+1
+
+
+# while(org>0):
+#     digit=org%10
+#     arm=arm+digit**count
+#     org=org//10
+
+
+# if(temp==arm):
+#     print("Armstrong number")
+# else:
+#     print("Not")    
+
+# hcf greatest common divisor
+# num1 = int(input("Enter first number: "))
+# num2 = int(input("Enter second number: "))
+
+# i = 1
+# hcf = 0
+
+# while i <= num1 and i <= num2:
+
+#     if num1 % i == 0 and num2 % i == 0:
+#         hcf = i
+
+#     i = i + 1
+
+# print("HCF:", hcf)
+
+
+# num1 = int(input("Enter first number: "))
+# num2 = int(input("Enter second number: "))
+
+# hcf = 0
+
+# for i in range(1, min(num1, num2) + 1):
+
+#     if num1 % i == 0 and num2 % i == 0:
+#         hcf = i
+
+# print("HCF:", hcf)
+
+
+# lost common divisor lcm
+
+# num1 = int(input("Enter first number: "))
+# num2 = int(input("Enter second number: "))
+
+# i = 1
+
+# while True:
+
+#     if i % num1 == 0 and i % num2 == 0:
+#         lcm = i
+#         break
+
+#     i = i + 1
+
+# print("LCM:", lcm)
+
+
+# num1 = int(input("Enter first number: "))
+# num2 = int(input("Enter second number: "))
+
+# for i in range(1, (num1 * num2) + 1):
+
+#     if i % num1 == 0 and i % num2 == 0:
+#         lcm = i
+#         break
+
+# print("LCM:", lcm)
+
+
+
+# num1=int(input("Enter a F number-: "))
+
+# num2=int(input("Enter a S number-: "))
+
+# lcm=0
+
+# for i in range(1,(num1*num2)+1):
+#     if(i%num1==0 and i%num2==0):
+#         lcm=i
+#         break
+# print(lcm)    
+
+
