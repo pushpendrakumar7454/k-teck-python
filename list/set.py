@@ -68,7 +68,7 @@
 # print(student.get("name"))
 
 # a = ["name", "age", "course"]
-# b = dict.fromkeys(a, 0)इसका इस्तेमाल एक नई Dictionary बनाने के लिए होता है, जिसमें दी गई सभी Keys की एक जैसी Value होती है।
+# b = dict.fromkeys(a, 0)
 # print(b)
 
 # student = {
