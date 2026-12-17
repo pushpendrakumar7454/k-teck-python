@@ -146,6 +146,8 @@
 # print("Odd num :",odd)
 
 
+
+
 # digit ke factorial ka sum
 # num=int(input("Enter a number-: "))
 
