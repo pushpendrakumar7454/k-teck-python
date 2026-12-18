@@ -216,3 +216,55 @@
 #     else:
 #         print("Invalid choice")
     
+
+
+# account = {
+#     "name": "Rahul",
+#     "balance": 5000
+# }
+
+# print("""
+# ----- BANK ACCOUNT SYSTEM -----
+
+# 1. Check Balance
+# 2. Deposit Money
+# 3. Withdraw Money
+# 4. Exit
+# """)
+
+# while True:
+#     choice = int(input("Enter your choice: "))
+
+#     if choice == 1:
+#         print("Account Holder:", account["name"])
+#         print("Current Balance:", account["balance"])
+
+#     elif choice == 2:
+#         amount = int(input("Enter deposit amount: "))
+
+#         if amount > 0:
+#             account["balance"] = account["balance"] + amount
+#             print("Money deposited successfully!")
+#             print("Current Balance:", account["balance"])
+#         else:
+#             print("Invalid amount")
+
+#     elif choice == 3:
+#         amount = int(input("Enter withdraw amount: "))
+
+#         if amount > 0:
+#             if amount <= account["balance"]:
+#                 account["balance"] = account["balance"] - amount
+#                 print("Money withdrawn successfully!")
+#                 print("Remaining Balance:", account["balance"])
+#             else:
+#                 print("Insufficient balance")
+#         else:
+#             print("Invalid amount")
+
+#     elif choice == 4:
+#         print("Thank you for using our bank!")
+#         break
+
+#     else:
+#         print("Invalid choice")
