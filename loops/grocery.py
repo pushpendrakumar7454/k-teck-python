@@ -336,6 +336,66 @@
 
 
 
+# plans={
+#     "basic":99,
+#     "standard":199,
+#     "premium":299,
+#     "unlimited":399
+# }
+
+# print('''
+#      ---show your choice----
+#      1.show recharge
+#      2.select plan
+#      3.recharge
+#      4.check balance
+#      5.exit
+# ''')
+
+# balance=500
+
+# while True:
+#     choice=int(input("Enter a choice-: "))
+
+#     if(choice==1):
+#         for key,value in plans.items():
+#             print(key,":",value)
+
+#     elif(choice==2):
+#         price=int(input("Select your plan price-: "))
+
+#         if price in plans.values():
+#             print("Your selected plan price:",price)
+#         else:
+#             print("plan is not available")
+
+#     elif(choice==3):
+#         price=int(input("Enter recharge amount-: "))
+
+#         if price in plans.values():
+
+#             if balance>=price:
+#                 balance=balance-price
+#                 print("recharge successful")
+#                 print("remaining balance",balance)
+#             else:
+#                 print("insufficient balance")
+#         else:
+#             print("invalid plan")
+
+#     elif(choice==4):
+#         print("Now your balance",balance)
+
+#     elif(choice==5):
+#         print("thanks for using our service")
+#         break
+
+#     else:
+#         print("invalid choice")
+
+
+
+
 plans={
     "basic":99,
     "standard":199,
@@ -343,16 +403,15 @@ plans={
     "unlimited":399
 }
 
-print('''
-     ---show your choice----
-     1.show recharge
-     2.select plan
-     3.recharge
-     4.check balance
-     5.exit
-''')
-
 balance=500
+
+print('''
+      Show all programs
+      1.show all plans
+      2.select your plan
+      3.recharge 
+      4.check balance
+''')
 
 while True:
     choice=int(input("Enter a choice-: "))
@@ -360,35 +419,19 @@ while True:
     if(choice==1):
         for key,value in plans.items():
             print(key,":",value)
-
     elif(choice==2):
-        price=int(input("Select your plan price-: "))
+        plan=int(input("select your plan-: "))
 
-        if price in plans.values():
-            print("Your selected plan price:",price)
+        if  plan in plans.values():
+            print("your selected plan price",plan)       
         else:
-            print("plan is not available")
-
+            print("plan is not availble")    
     elif(choice==3):
-        price=int(input("Enter recharge amount-: "))
+        plan=int(input("enter recharge amount-: "))
 
-        if price in plans.values():
-
-            if balance>=price:
-                balance=balance-price
-                print("recharge successful")
-                print("remaining balance",balance)
-            else:
-                print("insufficient balance")
-        else:
-            print("invalid plan")
-
+        if plan in plans.values():
+            if(balance>=plan):
+                balance=balance-plan
+                print("recharge succefull")
     elif(choice==4):
-        print("Now your balance",balance)
-
-    elif(choice==5):
-        print("thanks for using our service")
-        break
-
-    else:
-        print("invalid choice")
+        print("Now your balance",balance)            
