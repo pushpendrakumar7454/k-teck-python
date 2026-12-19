@@ -396,42 +396,83 @@
 
 
 
-plans={
-    "basic":99,
-    "standard":199,
-    "premium":299,
-    "unlimited":399
-}
+# plans={
+#     "basic":99,
+#     "standard":199,
+#     "premium":299,
+#     "unlimited":399
+# }
 
-balance=500
+# balance=500
 
-print('''
-      Show all programs
-      1.show all plans
-      2.select your plan
-      3.recharge 
-      4.check balance
-''')
+# print('''
+#       Show all programs
+#       1.show all plans
+#       2.select your plan
+#       3.recharge 
+#       4.check balance
+# ''')
 
-while True:
-    choice=int(input("Enter a choice-: "))
+# while True:
+#     choice=int(input("Enter a choice-: "))
 
-    if(choice==1):
-        for key,value in plans.items():
-            print(key,":",value)
-    elif(choice==2):
-        plan=int(input("select your plan-: "))
+#     if(choice==1):
+#         for key,value in plans.items():
+#             print(key,":",value)
+#     elif(choice==2):
+#         plan=int(input("select your plan-: "))
 
-        if  plan in plans.values():
-            print("your selected plan price",plan)       
-        else:
-            print("plan is not availble")    
-    elif(choice==3):
-        plan=int(input("enter recharge amount-: "))
+#         if  plan in plans.values():
+#             print("your selected plan price",plan)       
+#         else:
+#             print("plan is not availble")    
+#     elif(choice==3):
+#         plan=int(input("enter recharge amount-: "))
 
-        if plan in plans.values():
-            if(balance>=plan):
-                balance=balance-plan
-                print("recharge succefull")
-    elif(choice==4):
-        print("Now your balance",balance)            
+#         if plan in plans.values():
+#             if(balance>=plan):
+#                 balance=balance-plan
+#                 print("recharge succefull")
+#     elif(choice==4):
+#         print("Now your balance",balance)            
+
+
+
+# acount={
+#     "name":"rahul",
+#     "balance":500
+# }
+
+# print('''
+#    ----Bank Acount system----
+#    1.check balance
+#    2.deposit amount
+#    3.withdraw amount
+#    4.exit
+   
+# ''')
+
+
+# while True:
+#     choice=int(input("Enter your choice-: "))
+
+#     if(choice==1):
+#         print("Account Holder",acount["name"])
+#         print("Current Balance",acount["balance"])
+#     elif(choice==2):
+#         amount=int(input("Enter amount for deposit-: "))
+
+#         if(amount>0):
+#             acount["balance"]=acount["balance"]+amount
+#             print("amount deposit succefully")
+#         else:
+#             print("invaid amount")        
+#     elif(choice==3):
+#         amount=int(input("Enter amount for withdraw-: "))
+#         if(amount>0):
+#             acount["balance"]=acount["balance"]-amount
+#             print("amount withdraw succefully")
+#         else:
+#             print("invalid amount")    
+
+
