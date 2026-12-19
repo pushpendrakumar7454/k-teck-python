@@ -621,93 +621,86 @@
 acount={}
 
 print('''
-     1.create acount
-     2.check balance
-     3.deposit amount
-     4.withdraw amount
-     5.change pin
-     6.show account detail
-     7.exit
+   ----your bank detail---
+   1.create account
+   2.check balance
+   3.deposit amount
+   4.withdraw amount
+   5.pin change
+   6.check acount detail
+   7.exit
 ''')
 
-balance=0
 while True:
     choice=int(input("Enter a choice-: "))
 
     if(choice==1):
-        if(acount):
-            print("account allredy exist")
-        else:
-            name=input("Enter a name-: ")
-            pin=int(input("Enter a pin-: "))
-            balance=int(input("Enter a balance-: "))
-            if(pin>999 and pin<9999):
-                acount["name"]=name
-                acount["pin"]=pin
-                acount["balance"]=balance
-                print("acount created succefully")
-            else:
-                print("plase enter valid 4 digit pin")
-    if(choice==2):
-        if(acount):
-            pin=int(input("Enter a pin-: "))
-            name=input("Enter your name-: ")
+        name=input("Enter your name-: ")
+        pin=int(input("Enter a pin-: "))
+        balance=int(input("Enter a balance-: "))
 
-            if(acount['pin']==pin and acount["name"]==name):
-                print("----your current balance detail----")
-                print("current Balance",acount["balance"])
+        if(pin>999 and pin<9999):
+            acount["name"]=name
+            acount["pin"]=pin
+            acount["balance"]=balance
+            print("account created succefully")
         else:
-            print("please create first account")  
+            print("invalid pin")
+    elif(choice==2):
+        if(acount):
+            pin=int(input("Enter your pin-: "))
+            name=input("Enter your name-: ")
+            if(acount["pin"]==pin and acount["name"]==name):
+                print("your current balance-:",acount["balance"])
+        else:
+            print("account is not exist")         
     elif(choice==3):
         if(acount):
-            pin=int((input("Enter a pin-: "))) 
-            if(acount["pin"]==pin):
-                amount=int(input("ENter deposit amount-: "))
+            pin=int(input("ENter your pin-: "))
+            name=input("Enter your name-: ")
+
+            if(acount["pin"]==pin and acount["name"]==name):
+                amount=int(input("Enter a amount-: "))
                 if(amount>0):
                     acount["balance"]=acount["balance"]+amount
                     print("amount deposit succefully")
                 else:
-                    print("invalid amount")           
+                    print("invalid amount")
             else:
-                print("pin incorrect")
-        else:
-            print("account is not exist")
-    if(choice==4):
-        if(acount):
-            pin=int(input("Enter a pin-: "))
-            name=input("ENter a name--: ")
-            if(acount["pin"]==pin and acount["name"]==name):
-                amount=int(input("Enter withdraw amount-: "))
-                acount["balance"]=acount["balance"]-amount
-                print("amount withdraw")
-        else:
-            print("account is not exist") 
-    elif(choice==5):
-        if(acount):
-            oldpin=int(input("Enter a old pin-:"))
-
-            if(oldpin==acount["pin"]):
-                newPin=int(input("Enter a new pin-: "))
-                if(newPin>999 and newPin<9999):
-                    acount["pin"]=newPin
-                    print("pin changed succefully")
-                    print("Your new Pin",newPin)
-                else:
-                    print("invalid pin")
-            else:
-                print("please enter valid pin")            
-                
+                print("invalid pin")            
         else:
             print("account not exist")
+    elif(choice==4):
+        if(acount):
+            pin=int(input("Enter your pin-: "))
+            name=input("Enter your name-: ")
+
+            if(acount["pin"]==pin and acount["name"]==name):
+                amount=int(input("enter withdraw amount-:"))
+                if(amount>0):
+                    acount["balance"]-=amount
+                    print("amount withdraw succefully")
+                else:print('amount is wrong')
+            else:print("pin in correct")        
+        else:
+            print("acount not exist")                
+    if(choice==5) :
+        if(acount):
+            oldpin=int(input("ENter your oldpin-:"))
+            if(acount["pin"]==oldpin):
+                newPin=int(input("Enter your new pin-: "))
+                acount["pin"]=newPin
+                print("your new pin",newPin)
+            else:
+                print("pin incorrect")
+                    
+        else:
+            print("acount not exist")       
 
     elif(choice==6):
         if(acount):
-            print("----------your acount detail-----------")
-            print("account holder",acount["name"])
-            print("current balance",acount["balance"])
+            print("-----your account detail------")
+            print("acount holder name",acount['name'])
+            print("your corrent balance",acount["balance"])
         else:
-
-            print("no account found")        
-
-
-
+            print("acount nor exist")        
