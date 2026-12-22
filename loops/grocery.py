@@ -702,4 +702,11 @@
 #             print("acount holder name",acount['name'])
 #             print("your corrent balance",acount["balance"])
 #         else:
-#             print("acount nor exist")        
+#             print("acount nor exist")  
+# 
+# 
+num=[]
+
+for i in range(1,11):
+    num=num+[i]
+print(num)    
