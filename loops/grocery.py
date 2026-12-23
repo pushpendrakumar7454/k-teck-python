@@ -759,10 +759,43 @@
 #     print()
 
 
-for i in range(1,6):
-    for j in range(1,6):
-        if(j>=6-i):
-            print("* ",end="")
-        else:
-            print("  ",end="")
-    print()            
+# for i in range(1,6):
+#     for j in range(1,6):
+#         if(j>=6-i):
+#             print("* ",end="")
+#         else:
+#             print("  ",end="")
+#     print()            
+
+
+
+# num=[1,2,3,4,5,6]
+
+# my_list=[]
+
+# for i in num:
+#     if(i!=3):
+#         my_list=my_list+[i]
+
+# print(my_list)
+
+
+# l=[12,3,4,56]
+
+# for i in l:
+#     print(i)
+
+
+# f = [3, 4, 5, 34,34, 56, 56]
+
+# l = 0
+# sl = 0
+
+# for i in f:
+#     if i > l:
+#         sl = l
+#         l = i
+#     elif i > sl and i != l:
+#         sl = i
+# print(l)
+# print(sl)
