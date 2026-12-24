@@ -713,7 +713,7 @@
 
 
 # for i in range(1,6):
-#     for j in range(0,i-1+1):
+#     for j in range(0,i):
 #         print("*",end=' ')
 #     print()    
 
@@ -735,10 +735,10 @@
 #             print("  ",end="")
 #     print()        
 
-# for i in range(1,6):
-#     for j in range(0,6-i):
-#         print("* ",end="")
-#     print()    
+for i in range(1,6):
+    for j in range(0,6-i):
+        print("* ",end="")
+    print()    
 
 
 # for i in range(1,6):
@@ -799,3 +799,22 @@
 #         sl = i
 # print(l)
 # print(sl)
+
+
+
+# for i in range(1,5):
+#     for j in range(1,8):
+#         if(j>=5-i and j<=3+i):
+#             print("*",end=" ")
+#         else:
+#             print(" ",end=" ")
+#     print()             
+
+
+# for i in range(1,5):
+#     for j in range(1,8):
+#         if(j>=i and j<=8-i):
+#             print("*",end=" ")
+#         else:  
+#             print(" ",end=" ")
+#     print()          
