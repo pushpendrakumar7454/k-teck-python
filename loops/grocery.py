@@ -972,14 +972,26 @@
 #     print("Not Strong Number")
 
 
-l = [1, 2, 33, 4, 2, 3, 2]
+# l = [1, 2, 33, 4, 2, 3, 2]
 
-fre = {}
+# fre = {}
 
-for i in l:
-    if i in fre:
-        fre[i] = fre[i] + 1
-    else:
-        fre[i] = 1
+# for i in l:
+#     if i in fre:
+#         fre[i] = fre[i] + 1
+#     else:
+#         fre[i] = 1
 
-print(fre)
+# print(fre)
+
+
+
+# p="programmingggggggg"
+# fre={}
+
+# for i in p:
+#     if i in fre:
+#         fre[i]+=1
+#     else:
+#         fre[i]=1
+# print(fre)            
