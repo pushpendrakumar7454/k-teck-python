@@ -826,11 +826,160 @@
 
 
 
-for i in range(1, 5):
-    for j in range(1, i):
-        print(" ", end=" ")
+# for i in range(1, 5):
+#     for j in range(1, i):
+#         print(" ", end=" ")
 
-    for j in range(0, 9-2*i):
-        print("*", end=" ")
+#     for j in range(0, 9-2*i):
+#         print("*", end=" ")
 
-    print()
+#     print()
+
+
+
+
+# import random
+
+# user_score = 0
+# computer_score = 0
+
+# for i in range(1, 6):
+
+#     print("Attempt", i)
+
+#     user = input("Enter rock, paper or scissor: ").lower()
+
+#     computer = random.choice(["rock", "paper", "scissor"])
+
+#     print("Computer choice:", computer)
+
+#     if user == computer:
+#         print("Match Draw")
+
+#     elif user == "rock" and computer == "scissor":
+#         print("User Wins")
+#         user_score += 1
+
+#     elif user == "paper" and computer == "rock":
+#         print("User Wins")
+#         user_score += 1
+
+#     elif user == "scissor" and computer == "paper":
+#         print("User Wins")
+#         user_score += 1
+
+#     else:
+#         print("Computer Wins")
+#         computer_score += 1
+
+# print("\n----- FINAL RESULT -----")
+
+# print("User Score:", user_score)
+# print("Computer Score:", computer_score)
+
+# if user_score > computer_score:
+#     print("Congratulations! You Win the Game")
+
+# elif computer_score > user_score:
+#     print("Computer Wins the Game")
+
+# else:
+#     print("Game Draw")
+
+
+# An Armstrong Number is a number in which the sum of each digit raised to the power of the total number of digits is equal to the original number.
+# num=int(input("ENter your number-: "))
+# temp=num
+# arm=0
+# count=len(str(num))
+
+# while(num>0):
+#     d=num%10
+#     arm=arm+d**count
+#     num=num//10
+
+# if(arm==temp):
+#     print("arm")
+# else:
+#     print("not")        
+
+
+
+# num=int(input("Enter your number-: "))
+# temp=num
+# check=num
+# arm=0
+# count=0
+# while(num>0):
+#    count=count+1
+#    num=num//10
+
+# while(temp>0):
+#    digit=temp%10
+#    arm=arm+digit**count
+#    temp=temp//10
+# if(check==arm):
+#    print("arm")
+# else:
+#    print("not")      
+
+   
+# A Strong Number is a number in which the sum of the factorial of each digit is equal to the original number.
+
+# किसी संख्या के प्रत्येक अंक का Factorial निकालकर उनका योग करने पर यदि वही मूल संख्या प्राप्त हो, तो उसे Strong Number कहते हैं।
+
+# num=int(input("Enter your number-: "))
+
+# temp=num
+# strong=0
+
+# while(temp>0):
+#     d=temp%10
+#     fact=1
+#     for i in range(1,d+1):
+#         fact=fact*i
+#     strong=strong  +fact
+#     temp=temp//10
+
+# if(strong==num):
+#     print("strong")
+# else:
+#     print("not")          
+
+
+
+
+# num = int(input("Enter your number: "))
+# temp = num
+# check = num
+# strong = 0
+
+# while temp > 0:
+#     digit = temp % 10
+#     fact = 1
+#     i = 1
+
+#     while i <= digit:
+#         fact = fact * i
+#         i = i + 1
+
+#     strong = strong + fact
+#     temp = temp // 10
+
+# if check == strong:
+#     print("Strong Number")
+# else:
+#     print("Not Strong Number")
+
+
+l = [1, 2, 33, 4, 2, 3, 2]
+
+fre = {}
+
+for i in l:
+    if i in fre:
+        fre[i] = fre[i] + 1
+    else:
+        fre[i] = 1
+
+print(fre)
